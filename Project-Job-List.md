@@ -6,6 +6,7 @@
 * Get Minetest 0.4.14 on the git
 * Add gamemode "Modern City Builder" from D.'s Sandbox
 * Moddb Page setup
+* Figure out best way to teach Lua
 
 **Coding** -
 
