@@ -9,6 +9,9 @@
 * Figure out best way to teach Lua - _Assigned to Mike_ (but would welcome help!!)
 
 **Coding:** 
+* Remove "fleshy" from tools and mobs so that players and animals can't do damage to each other. - Unassigned
+* Quiz Mod - Asks players questions.  Should be an option to give a reward if they get it right (only 1 try though or how should it work?  If they get it wrong new question?  Maybe they need to score a certain % on the quiz as a whole) - Unassigned
+* Question Mod - Could be used as a game and lua glossary
 
 **2D:**
 * New texture pack to separate it from Minecraft and Minetest - _Unassigned_
