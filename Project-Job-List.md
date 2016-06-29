@@ -11,7 +11,7 @@
 **Coding:** 
 * Remove "fleshy" from tools and mobs so that players and animals can't do damage to each other. - _Unassigned_
 * Quiz Mod - Asks players questions.  Should be an option to give a reward if they get it right (only 1 try though or how should it work?  If they get it wrong new question?  Maybe they need to score a certain % on the quiz as a whole) - _Unassigned_
-* Question Mod - Could be used as a game and lua glossary
+
 
 **2D:**
 * New texture pack to separate it from Minecraft and Minetest - _Unassigned_
@@ -24,6 +24,7 @@
 * Minecraft 1.8 minecraft skins compatibility (mod?)
 * Ability to edit like in Cube 2 with scrolling the mousewheel to create and delete blocks, and a way to create angles in the blocks. Perhaps a modification of worldedit
 * Easy way to add new sounds and music
+* Question Mod - Could be used as a game and Lua glossary
 
 ## Low Priority
 **General:**
