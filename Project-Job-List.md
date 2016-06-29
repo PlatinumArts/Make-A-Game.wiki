@@ -14,7 +14,7 @@
 ## Medium Priority
 **Coding**
 * Minecraft 1.8 minecraft skins compatibility (mod?)
-* Ability to edit like in Cube 2 with scrolling the mousewheel to create and delete blocks, and a way to create angles in the blocks.
+* Ability to edit like in Cube 2 with scrolling the mousewheel to create and delete blocks, and a way to create angles in the blocks. Perhaps a modification of worldedit
 * Easy way to add new sounds and music
 
 ## Low Priority
