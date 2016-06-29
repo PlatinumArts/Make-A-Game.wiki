@@ -1,4 +1,4 @@
-Welcome to the Make-A-Game wiki!  You can download the project http://makeagamefree.com
+Welcome to the Make-A-Game wiki!  You can download the project at http://makeagamefree.com
 
 # OBJECTIVE
 1) To teach people of all ages the different facets for creating a game such as Coding, Game Design, Level Design, Modeling And Animation (mostly importing through Blender), 2D Art (Skins and Textures), Sounds, and Music.
