@@ -3,10 +3,10 @@
 
 ## High Priority
 **General:**
-* Get Minetest 0.4.14 on the git - Assigned to Mike
-* Add gamemode "Modern City Builder" from D.'s Sandbox - Assigned To Mike
-* Moddb Page setup - Assigned To Mike
-* Figure out best way to teach Lua - Assigned to Mike (but would welcome help!!)
+* Get Minetest 0.4.14 on the git - _Assigned to Mike_
+* Add gamemode "Modern City Builder" from D.'s Sandbox - _Assigned To Mike_
+* Moddb Page setup - _Assigned To Mike_
+* Figure out best way to teach Lua - _Assigned to Mike_ (but would welcome help!!)
 
 **Coding:** 
 
