@@ -25,6 +25,8 @@
 ## Low Priority
 **General:**
 * Brainstorm different game modes we can have such as racing, "zoo", and what learning game modes too.  Ideas could be inspiration from word pacman, Reader/Math Rabbit
+* Export Worldedit selections as OBJ
+* Ability to use it to make movies
 
 **In Progress**
 
