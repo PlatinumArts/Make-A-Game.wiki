@@ -13,6 +13,9 @@
 **2D:**
 * New texture pack to separate it from Minecraft and Minetest - _Unassigned_
 
+**Media**
+* Trailer - _Assigned to Sonic_
+
 ## Medium Priority
 **Coding:**
 * Minecraft 1.8 minecraft skins compatibility (mod?)
