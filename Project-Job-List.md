@@ -3,12 +3,12 @@
 
 ## High Priority
 **General:**
-* Get Minetest 0.4.14 on the git
-* Add gamemode "Modern City Builder" from D.'s Sandbox
-* Moddb Page setup
-* Figure out best way to teach Lua
+* Get Minetest 0.4.14 on the git - Assigned to Mike
+* Add gamemode "Modern City Builder" from D.'s Sandbox - Assigned To Mike
+* Moddb Page setup - Assigned To Mike
+* Figure out best way to teach Lua - Assigned to Mike (but would welcome help!!)
 
-**Coding:** -
+**Coding:** 
 
 **2D:**
 * New texture pack to separate it from Minecraft and Minetest
