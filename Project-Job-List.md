@@ -11,7 +11,7 @@
 **Coding:** 
 
 **2D:**
-* New texture pack to separate it from Minecraft and Minetest
+* New texture pack to separate it from Minecraft and Minetest - _Unassigned_
 
 ## Medium Priority
 **Coding:**
