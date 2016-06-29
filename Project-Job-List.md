@@ -10,7 +10,8 @@
 
 **Coding** -
 
-
+**2D**
+* New texture pack to separate it from Minecraft and Minetest
 
 ## Medium Priority
 **Coding**
@@ -20,3 +21,7 @@
 
 ## Low Priority
 * Brainstorm different game modes we can have such as racing, "zoo", and what learning game modes too.  Ideas could be inspiration from word pacman, Reader/Math Rabbit
+
+**In Progress**
+
+**COMPLETED**
