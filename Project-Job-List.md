@@ -32,6 +32,6 @@
 * Export Worldedit selections as OBJ
 * Ability to use it to make movies
 
-**In Progress**
+##In Progress
 
-**COMPLETED**
+##COMPLETED
