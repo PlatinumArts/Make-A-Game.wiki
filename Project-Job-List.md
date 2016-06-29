@@ -2,13 +2,20 @@
 # To Do List:
 
 ## High Priority
-### Coding -
+**General**
+* Get Minetest 0.4.14 on the git
+* Add gamemode "Modern City Builder" from D.'s Sandbox
+* Moddb Page setup
+
+**Coding** -
 
 
 
 ## Medium Priority
-### Coding
+**Coding**
 * Minecraft 1.8 minecraft skins compatibility (mod?)
 * Ability to edit like in Cube 2 with scrolling the mousewheel to create and delete blocks, and a way to create angles in the blocks.
+* Easy way to add new sounds and music
 
 ## Low Priority
+* Brainstorm different game modes we can have such as racing, "zoo", and what learning game modes too.  Ideas could be inspiration from word pacman, Reader/Math Rabbit
